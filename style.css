@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif; /* Fonte padrão*/
+    margin: 0 ; /*Remove a magem*/
+    background-color: #f8fafc; /* cor do fundo */
+    color: #1e293b ;
+
+}
+/*Estilização Cabeçalho */
+header{
+    background-color: #0f5ba7;
+    color: white;
+    text-align: center; /* Centraliza tudo no cabeçalho */
+    padding: 20px; /*Espaço interno */
+
+}
+.logo{
+    width: 80px; /*Define o tamanho da logo */
+    
+}
+
+/* MENU DE NAVEGAÇÃO (NAV)*/
+nav ul {
+    list-style: none; /* Remove as bolinhas da lista */
+    padding: 0; /* Remove o espaço interno */
+}
+nav li {
+    display: inline; /* Coloca os itens na mesma linha*/
+    margin: 0 10px; /*Espaço entre os itens */
+}
+nav a {
+    color: white;   /* Cor do texto dos links*/
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: bold ; /*Deixa o texto em negrito */
+}
+
+/* MAIN */
+main{
+    padding: 20px
+}
+/* Seções */
+section{
+    background-color: white;
+    padding
+}
